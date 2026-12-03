@@ -20,9 +20,14 @@ These packages generate feeds. Their call shapes differ, and this README says wh
 - [go-feed](https://github.com/RumenDamyanov/go-feed) — Go module, with Gin, Echo, Fiber, and Chi adapters
 - [rust-feed](https://github.com/RumenDamyanov/rust-feed) — this crate
 
-## Related Rust crate
+## Rust crates
 
-[rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap) builds XML, plain text, HTML, and Google News sitemaps, plus a sitemap index. It is the Rust sitemap crate in this set, and it has its own API.
+These crates build documents. Each one has its own API.
+
+- [rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap) — XML, text, HTML, and Google News sitemaps
+- [rust-calendar](https://github.com/RumenDamyanov/rust-calendar) — iCalendar events
+- [rust-vcard](https://github.com/RumenDamyanov/rust-vcard) — vCard 3.0 and 4.0
+- [rust-seo](https://github.com/RumenDamyanov/rust-seo) — meta tags, JSON-LD, and a deterministic score
 
 ## Differences from the other feed packages
 
