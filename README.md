@@ -20,7 +20,9 @@ These packages generate feeds. Their call shapes differ, and this README says wh
 - [go-feed](https://github.com/RumenDamyanov/go-feed) — Go module, with Gin, Echo, Fiber, and Chi adapters
 - [rust-feed](https://github.com/RumenDamyanov/rust-feed) — this crate
 
-The other Rust document crate is [rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap).
+## Related Rust crate
+
+[rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap) builds XML, plain text, HTML, and Google News sitemaps, plus a sitemap index. It is the Rust sitemap crate in this set, and it has its own API.
 
 ## Differences from the other feed packages
 
